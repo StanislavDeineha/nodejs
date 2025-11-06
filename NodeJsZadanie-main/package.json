@@ -1,0 +1,12 @@
+{
+  "name": "nodejs-zadanie",
+  "version": "1.0.0",
+  "description": "Simple guestbook HTTP server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "author": "Daniil & Stanislaw Okupanci",
+  "license": "MIT"
+}
